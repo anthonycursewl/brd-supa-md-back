@@ -1,0 +1,86 @@
+# ========== Rust / Cargo ==========
+# Ignore build output directory
+/target/
+
+# If this repository contains nested Cargo projects, ignore their target directories too
+**/target/
+
+# Generated compiler artifacts
+**/*.rmeta
+**/*.rlib
+**/*.dSYM/
+
+# If you're building libraries, you may want to commit Cargo.lock. Keep it if
+# this is an application; uncomment the following line to ignore it for libraries:
+# /Cargo.lock
+
+# ========== Editor & OS files ==========
+# VSCode
+.vscode/*
+!.vscode/extensions.json
+!.vscode/tasks.json
+!.vscode/launch.json
+
+# JetBrains IDEs (IntelliJ, CLion, etc.)
+.idea/
+*.iml
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Linux
+.cache
+.local/share/Trash/**
+
+# Swap / temp files
+*~
+*.swp
+*.swo
+
+# ========== Environment / Secrets ==========
+# dotenv files (local environment variables)
+.env
+.env.*.local
+.env.local
+
+# ========== Logs & reports ==========
+*.log
+logs/
+coverage/
+lcov-report/
+
+# ========== Binary / Build outputs ==========
+*.exe
+*.dll
+*.so
+*.dylib
+
+# WASM / WebAssembly pack output
+/pkg/
+
+# ========== Profiling / Coverage ==========
+*.profraw
+*.profdata
+
+# ========== Tooling / Language Server ==========
+# Rust Analyzer
+rust-project.json
+
+# Cargo cache and temporary files
+.cargo/
+
+# ========== Optional: Node / frontend (if present) ==========
+node_modules/
+dist/
+
+# ========== Misc / Generated files ==========
+# Generated bindings, codegen outputs, etc.
+generated/
+
+# Keep this file minimal and project-specific. Adjust as needed.
+target/
+.env

@@ -1,0 +1,32 @@
+[package]
+name = "brd-supa-md"
+version = "0.1.0"
+edition = "2021"
+description = "Markdown notes + projects with objectives, comments and versioned diffs"
+license = "MIT"
+
+[dependencies]
+axum = { version = "0.8", features = ["macros"] }
+tokio = { version = "1", features = ["full"] }
+sqlx = { version = "0.8", features = ["runtime-tokio", "tls-rustls", "postgres", "uuid", "chrono", "json", "migrate", "macros"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+chrono = { version = "0.4", features = ["serde"] }
+uuid = { version = "1", features = ["v4", "serde"] }
+thiserror = "2"
+tower-http = { version = "0.6", features = ["cors", "trace", "catch-panic"] }
+tower = { version = "0.5", features = ["util"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter", "fmt"] }
+dotenvy = "0.15"
+reqwest = { version = "0.12", features = ["json"], default-features = false }
+base64 = "0.22"
+jsonwebtoken = "9"
+rand = "0.8"
+sha2 = "0.10"
+async-trait = "0.1"
+anyhow = "1"
+
+[dev-dependencies]
+http-body-util = "0.1"
+tower = { version = "0.5", features = ["util"] }
